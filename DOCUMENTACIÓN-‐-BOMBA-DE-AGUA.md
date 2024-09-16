@@ -16,9 +16,9 @@ Arquitectura y Diseño: motorcito, cables ( +, -), herramientas (destornillador,
 
 Diagramas de Esquemas Eléctricos:
 
-Documento de Diseño de elementos de soporte:
+Documento de Diseño de elementos soporte 3D:
 
-Planificación de Proyecto:
+**Planificación de Proyecto:** Nuestro grupo estuvo debatiendo entre que proyecto nos interesaba mas y fuera mas fácil y también si teníamos los materiales a nuestra disposición, nos decidimos con la bomba de agua ya que teníamos los materiales a mano y nos gusto. Pensamos en que hace cada integrante del grupo y nos dividimos los materiales.
 
 Plan de Tiempos:
 
