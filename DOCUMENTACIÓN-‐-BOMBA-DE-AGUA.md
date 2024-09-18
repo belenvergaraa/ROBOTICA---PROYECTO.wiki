@@ -10,7 +10,7 @@ Manual de uso:
 
 Capacitación:
 
-Programas:
+Programas: Arduino, Visual studyo code, Tinkercad
 
 Arquitectura y Diseño: motorcito, cables ( +, -), herramientas (destornillador, estaño, soldadora, alicate).
 
